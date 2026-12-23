@@ -1,0 +1,37 @@
+{
+   "ActiveEmotionalView":"Default View",
+   "Default View_ScaleFactor":"0.931051",
+   "Default View_TopLeft":"-2,361",
+   "ExpandedHierarchyInLayout":"",
+   "guistr":"# # String gsaved with Nlview 7.8.0 2024-04-26 e1825d835c VDI=44 GEI=38 GUI=JA:21.0 TLS
+#  -string -flagsOSRD
+preplace port DDR -pg 1 -lvl 6 -x 1950 -y 120 -defaultsOSRD
+preplace port FIXED_IO -pg 1 -lvl 6 -x 1950 -y 140 -defaultsOSRD
+preplace inst processing_system7_0 -pg 1 -lvl 5 -x 1690 -y 170 -defaultsOSRD
+preplace inst axi_dma_0 -pg 1 -lvl 3 -x 960 -y 130 -defaultsOSRD
+preplace inst axi_smc -pg 1 -lvl 2 -x 550 -y 230 -defaultsOSRD
+preplace inst rst_ps7_0_50M -pg 1 -lvl 1 -x 200 -y 410 -defaultsOSRD
+preplace inst axi_mem_intercon -pg 1 -lvl 4 -x 1320 -y 160 -defaultsOSRD
+preplace inst qos_shaper_core_0 -pg 1 -lvl 3 -x 960 -y 690 -defaultsOSRD
+preplace netloc processing_system7_0_FCLK_CLK0 1 0 6 10 300 400 320 750 -10 1160 320 1470 280 1910
+preplace netloc processing_system7_0_FCLK_RESET0_N 1 0 6 20 310 380J 330 NJ 330 NJ 330 NJ 330 1920
+preplace netloc rst_ps7_0_50M_peripheral_aresetn 1 1 3 390 340 760 250 1170
+preplace netloc axi_dma_0_M_AXI_MM2S 1 3 1 N 70
+preplace netloc axi_dma_0_M_AXI_S2MM 1 3 1 N 90
+preplace netloc axi_mem_intercon_M00_AXI 1 4 1 N 160
+preplace netloc axi_smc_M00_AXI 1 2 1 690 80n
+preplace netloc processing_system7_0_DDR 1 5 1 NJ 120
+preplace netloc processing_system7_0_FIXED_IO 1 5 1 NJ 140
+preplace netloc processing_system7_0_M_AXI_GP0 1 1 5 410 310 NJ 310 NJ 310 NJ 310 1930
+preplace netloc axi_smc_M01_AXI 1 2 1 690 240n
+preplace netloc axi_dma_0_M_AXIS_MM2S 1 2 2 770 0 1140
+preplace netloc qos_shaper_core_0_M00_AXIS 1 2 2 780 10 1150
+levelinfo -pg 1 -10 200 550 960 1320 1690 1950
+pagesize -pg 1 -db -bbox -sgen -10 -130 2130 1110
+"
+}
+{
+   "da_axi4_cnt":"7",
+   "da_clkrst_cnt":"4",
+   "da_ps7_cnt":"1"
+}

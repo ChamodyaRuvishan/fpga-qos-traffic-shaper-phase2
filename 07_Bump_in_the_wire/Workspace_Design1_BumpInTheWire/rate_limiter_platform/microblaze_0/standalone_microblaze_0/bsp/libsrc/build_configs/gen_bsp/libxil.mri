@@ -1,0 +1,6 @@
+create libxil.a
+addlib /home/chamodya/Workspace_Design1_BumpInTheWire/rate_limiter_platform/microblaze_0/standalone_microblaze_0/bsp/libsrc/build_configs/gen_bsp/libsrc/uartlite/src/libuartlite.a
+addlib /home/chamodya/Workspace_Design1_BumpInTheWire/rate_limiter_platform/microblaze_0/standalone_microblaze_0/bsp/libsrc/build_configs/gen_bsp/libsrc/gpio/src/libgpio.a
+addlib /home/chamodya/Workspace_Design1_BumpInTheWire/rate_limiter_platform/microblaze_0/standalone_microblaze_0/bsp/libsrc/build_configs/gen_bsp/libsrc/axiethernet/src/libaxiethernet.a
+save
+end

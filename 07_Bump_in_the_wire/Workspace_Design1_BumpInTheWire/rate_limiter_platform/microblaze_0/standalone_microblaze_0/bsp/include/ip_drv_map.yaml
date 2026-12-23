@@ -1,0 +1,18 @@
+axi_ethernet_0:
+- axi_ethernet
+- axiethernet
+axi_ethernet_1:
+- axi_ethernet
+- axiethernet
+axi_key:
+- axi_gpio
+- gpio
+axi_led:
+- axi_gpio
+- gpio
+axi_uartlite_0:
+- axi_uartlite
+- uartlite
+global_rate_limiter_0:
+- global_rate_limiter
+- None

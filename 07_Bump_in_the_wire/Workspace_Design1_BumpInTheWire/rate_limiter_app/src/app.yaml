@@ -1,0 +1,4 @@
+domain_path: /home/chamodya/Workspace_Design1_BumpInTheWire/rate_limiter_platform/export/rate_limiter_platform/sw/standalone_microblaze_0
+app_src_dir: /tools/Xilinx/Vitis/2024.2/data/embeddedsw/lib/sw_apps/empty_application
+template: empty_application
+lang: c
